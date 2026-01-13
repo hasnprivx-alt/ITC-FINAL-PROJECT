@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Take Attendance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2>Take Attendance</h2>
+
+<label>Date:</label>
+<input type="date" id="attendanceDate">
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody id="attendanceTable"></tbody>
+</table>
+
+<button onclick="saveAttendance()">Save Attendance</button>
+<a href="index.html">Back</a>
+
+<script src="app.js"></script>
+</body>
+</html>
